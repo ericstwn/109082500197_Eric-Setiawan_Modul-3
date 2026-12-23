@@ -189,9 +189,9 @@ int main() {
 ```
 ### Output unguided 1 :
 
-##### Output 1
+##### Output 
 
-![Screenshot Output Unguided 1_1](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL3/output/output-soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
 
 ## penjelasan unguided 1
 Program ini buat ngolah data nilai maksimal 10 mahasiswa, dan kodenya dipecah jadi tiga file. mahasiswa.h isinya struct Mahasiswa dan daftar fungsi. mahasiswa.cpp isinya fungsi buat input data, nampilin data, dan ngitung nilai akhir (UTS 30%, UAS 40%, tugas 30%). main.cpp minta jumlah mahasiswa, ngecek harus 1 sampai 10, lalu input dan nampilin datanya pakai loop for.
@@ -255,9 +255,9 @@ int main() {
 ```
 ### Output unguided 2 :
 
-##### Output 1
+##### Output 
 
-![Screenshot Output Unguided 1_1](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL3/output/output-soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal2.png)
 
 ## penjelasan unguided 2 pointer
 Program ini buat nyimpen dan nampilin data mata pelajaran, dan kodenya dipecah jadi tiga file. pelajaran.h isinya struct pelajaran (nama dan kode matkul) serta daftar fungsinya. pelajaran.cpp isinya fungsi buat_pelajaran buat ngisi data ke struct, dan tampil_pelajaran buat nampilinnya pakai cout. main.cpp ngisi data "Struktur Data" dengan kode "STD", lalu manggil kedua fungsi tadi.
@@ -370,9 +370,9 @@ int main() {
 ```
 ### Output unguided 3 :
 
-##### Output 1
+##### Output
 
-![Screenshot Output Unguided 1_1](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL3/output/output-soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal3.png)
 
 ## penjelasan unguided 3
 Program ini buat nukar isi array 2D dan isi variabel lewat pointer, dan kodenya dipecah jadi tiga file. array.h isinya daftar fungsi. array.cpp isinya fungsi tampilArray2D buat nampilin array 3x3, tukarIsiArray buat nukar elemen di posisi yang sama antara dua array, dan tukarIsiPointer buat nukar nilai dua variabel lewat pointer. Ketiganya pakai temp atau cout sesuai tugasnya, di mana temp jadi penampung sementara saat menukar. main.cpp nyiapin array A dan B, lalu nukar elemen di baris 1 kolom 1. Karena indeks mulai dari 0, yang ketukar itu angka tengahnya, yaitu 5 dan 14. Setelah itu p1 dan p2 nunjuk ke val1 dan val2, lalu nilainya ditukar dari 99 dan 88 jadi 88 dan 99.
